@@ -1,0 +1,356 @@
+/*<weight>: Use a value from 100 to 900
+<uniquifier>: Use a unique and descriptive class name*/
+
+/* inter-regular - latin-ext */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/inter-v20-latin-ext-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* inter-italic - latin-ext */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Inter';
+  font-style: italic;
+  font-weight: 400;
+  src: url('../fonts/inter-v20-latin-ext-italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* inter-700 - latin-ext */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/inter-v20-latin-ext-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+
+body {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;                  /* Domyślna waga dla tekstów, czyli Twój Regular */
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0px;
+  background-color: grey;
+}
+
+:root {
+  --color-font-white: #eaeaea;
+  --color-primary-blue: #3b6cf3;
+  --border-radius: 12px;
+}
+nav {
+  background-color: var(--color-primary-blue);
+  color: var(--color-font-white);
+  margin: 0px;
+  display: flex;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.295), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  border-bottom-left-radius: var(--border-radius);
+  border-bottom-right-radius: var(--border-radius);
+  
+
+  position: sticky;
+  top: 0;
+  z-index: 1000; 
+  transition: all 0.3s ease;
+}
+#logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 2rem;
+    width: 25%;
+}
+#nav-links{
+    display: flex;
+  gap: 2rem;
+  justify-content: space-around;
+  width: 50%;
+}
+nav ul{
+    list-style-type: none;
+}
+nav li{
+    padding: 2rem;
+    color: rgb(0, 0, 0);
+    transition: padding 0.3s ease;
+}
+nav li a {
+    color: var(--color-font-white);
+    text-decoration: none;
+}
+nav li a:hover{
+    color: var(--color-font-white);
+    text-decoration:line-through;
+}
+nav.scrolled li {
+  padding: 0.6rem; /* Shrinks to 80% of the original 2rem height */
+}
+
+
+#hero {
+  height: 400px; 
+  overflow: hidden;
+  margin: 1rem;
+  display: flex;
+  justify-content: center;
+  width: auto;
+}
+
+#hero-bg {
+
+  width: 100%;
+  height: 100%;
+  max-width: 1203px;
+  object-fit: cover;
+  object-position: top center;
+  z-index: -1;
+border-top-left-radius: var(--border-radius);
+border-bottom-left-radius: var(--border-radius);
+}
+
+#hero-content{
+    display:flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+  margin:1rem;
+  padding-left:3.5rem;
+  background-color: rgb(255, 255, 255);
+  color: #000000;
+  margin: 0px;
+  border-top-right-radius: var(--border-radius);
+border-bottom-right-radius: var(--border-radius);
+flex: 1;
+
+}
+#hero-content h1{
+    color:var(--color-primary-blue);
+}
+
+#cert-list{
+    display: flex;
+}
+#cert-section{
+background-color: var(--color-primary-blue);
+margin: 1rem;
+border-radius: var(--border-radius);
+}
+#cert-section > h2{
+color:var(--color-font-white);
+display: flex;
+justify-content: center;
+}
+
+.cert-card {
+  background: #ffffff;
+  border-radius: var(--border-radius);
+  padding: 24px;
+  margin: 10px;
+
+}
+
+.cert-card:hover {
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  transition: background 0.2s ease, transform 0.1s ease;
+  background-color: rgb(214, 217, 219);
+}
+
+.cert-card h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: var(--color-primary-blue);
+}
+
+.cert-short-desc {
+  color: #555;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+/* Make it highly visible that this is clickable */
+.show-more-btn {
+  background: #0066cc;
+  color: white;
+  border: none;
+  border-radius: var(--border-radius);
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.show-more-btn:hover {
+  background: #0052a3;
+}
+
+.show-more-btn:active {
+  transform: scale(0.98);
+}
+
+.show-more-btn .icon {
+  transition: transform 0.3s ease;
+}
+
+/* Hidden by default */
+.cert-more-info {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.4s ease, opacity 0.4s ease, margin-top 0.4s ease;
+}
+
+.cert-more-info p {
+  color: #333;
+  line-height: 1.6;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+}
+
+/* Classes added by JavaScript when clicked */
+.cert-card.active .cert-more-info {
+  max-height: 200px; /* Adjust if your text is very long */
+  opacity: 1;
+  margin-top: 16px;
+}
+
+
+
+
+
+/* Section Layout */
+.portfolio-section {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: sans-serif;
+}
+
+.section-heading {
+  text-align: center;
+  font-size: 2rem;
+  color: #1a1a1a;
+  margin-bottom: 30px;
+}
+
+/* CSS Grid for side-by-side cards on larger screens */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+/* Project Card Base */
+.project-card {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  transition: box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card:hover {
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.project-card h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 1.4rem;
+  color: #1a1a1a;
+}
+
+.project-short-desc {
+  color: #555;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  flex-grow: 1; /* Pushes the buttons to the bottom evenly */
+}
+
+/* Button Layout Container */
+.project-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap; /* Prevents squishing on very small screens */
+}
+
+/* GitHub Button Styling */
+.github-btn {
+  background: #24292e; /* Classic GitHub dark gray */
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  transition: background 0.2s ease;
+  display: inline-block;
+}
+
+.github-btn:hover {
+  background: #000000;
+}
+
+/* Reusing the Show More Button styles */
+.show-more-btn {
+  background: #0066cc;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.show-more-btn:hover {
+  background: #0052a3;
+}
+
+.show-more-btn .icon {
+  transition: transform 0.3s ease;
+}
+
+/* Hidden More Info Section */
+.project-more-info {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.4s ease, opacity 0.4s ease, margin-top 0.4s ease;
+}
+
+.project-more-info p {
+  color: #333;
+  line-height: 1.6;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+}
+
+/* Active State (Toggled by JS) */
+.project-card.active .project-more-info {
+  max-height: 300px;
+  opacity: 1;
+  margin-top: 16px;
+}
+
+.project-card.active .show-more-btn .icon {
+  transform: rotate(180deg);
+}
+
+
+
