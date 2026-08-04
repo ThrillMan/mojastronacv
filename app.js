@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
   buttons.forEach(button => {
     button.addEventListener('click', function() {
       // Find the parent card of the clicked button
-      const card = this.closest('.cert-card', '.project-card');
+      const card = this.closest('.expandable-card');
       
       // Toggle the 'active' class to show/hide info
       card.classList.toggle('active');
@@ -32,3 +32,12 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 });
+
+const email = function(){
+    var encoded = "bWFpbEB3b2pjaWVjaGdsYWR5c3ouY29t";
+    var address = atob(encoded);
+
+    var wrap = document.getElementById("email-wrap");
+    wrap.innerHTML =
+      '<a href="mailto:' + address + '">' + address + "</a>";
+}

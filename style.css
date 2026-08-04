@@ -27,7 +27,10 @@
   font-weight: 700;
   src: url('../fonts/inter-v20-latin-ext-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
-
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px; 
+}
 
 body {
     font-family: "Inter", sans-serif;
@@ -35,14 +38,22 @@ body {
   font-size: 16px;
   line-height: 1.6;
   margin: 0px;
-  background-color: grey;
+  background-color: rgb(226, 226, 226);
 }
 
 :root {
   --color-font-white: #eaeaea;
+  --color-font-desc:#555;
   --color-primary-blue: #3b6cf3;
   --border-radius: 12px;
+  --section-margin: 1rem;
+  --color-hover: rgb(214, 217, 219);
 }
+
+.no-break {
+  white-space: nowrap;
+}
+
 nav {
   background-color: var(--color-primary-blue);
   color: var(--color-font-white);
@@ -63,8 +74,10 @@ nav {
     justify-content: center;
     align-items: center;
     padding-left: 2rem;
+    
     width: 25%;
 }
+
 #nav-links{
     display: flex;
   gap: 2rem;
@@ -91,11 +104,31 @@ nav.scrolled li {
   padding: 0.6rem; /* Shrinks to 80% of the original 2rem height */
 }
 
-
+@media (max-width: 1200px) {
+  #nav-links {
+    width: 75%;
+    gap: 0.5rem;
+  }
+  
+  nav li {
+    padding: 2rem 1rem;
+  }
+}
+@media (max-width: 900px) {
+  #nav-links {
+    display: none;
+  }
+  
+  #logo {
+    width: 100%;
+    padding-left: 0;
+    justify-content: center;
+  }
+}
 #hero {
   height: 400px; 
   overflow: hidden;
-  margin: 1rem;
+  margin: var(--section-margin);
   display: flex;
   justify-content: center;
   width: auto;
@@ -107,7 +140,7 @@ nav.scrolled li {
   height: 100%;
   max-width: 1203px;
   object-fit: cover;
-  object-position: top center;
+ object-position: top left;
   z-index: -1;
 border-top-left-radius: var(--border-radius);
 border-bottom-left-radius: var(--border-radius);
@@ -119,9 +152,11 @@ border-bottom-left-radius: var(--border-radius);
     align-items: flex-start;
     flex-direction: column;
   margin:1rem;
-  padding-left:3.5rem;
+  margin-top: 0;
+  padding-top: 0;
+  padding:3.5rem;
   background-color: rgb(255, 255, 255);
-  color: #000000;
+  color: var(--color-font-desc);
   margin: 0px;
   border-top-right-radius: var(--border-radius);
 border-bottom-right-radius: var(--border-radius);
@@ -132,49 +167,102 @@ flex: 1;
     color:var(--color-primary-blue);
 }
 
-#cert-list{
-    display: flex;
-}
-#cert-section{
-background-color: var(--color-primary-blue);
-margin: 1rem;
-border-radius: var(--border-radius);
-}
-#cert-section > h2{
-color:var(--color-font-white);
-display: flex;
-justify-content: center;
+@media (max-width: 900px) { 
+  #hero{
+    flex-direction: column;
+    
+  }
+  #hero-bg{
+    border-bottom-left-radius: 0;
+    border-top-right-radius: var(--border-radius);
+  }
+  #hero-content{
+      border-top-right-radius:0;
+      border-bottom-left-radius: var(--border-radius);
+      padding: 1rem;
+  }
+
 }
 
-.cert-card {
+.skills-section{
+  display: flex;
+  flex-direction: column;
+background-color: var(--color-primary-blue);
+  margin: var(--section-margin);
+  border-radius: var(--border-radius);
+
+}
+.skills-section h2{
+  margin: 1rem;
+  display: flex;
+  justify-content: center;
+  color:var(--color-font-white);
+}
+#cert-section{
+
+}
+
+
+.list{
+  display: flex;
+  flex-direction: row;
+
+  overflow-x: auto; /* Enables horizontal scrolling when content overflows */
+  flex-wrap: nowrap; /* Forces items to stay on a single line */
+  /* Optional: Makes scrolling feel smoother on touch devices */
+  -webkit-overflow-scrolling: touch; 
+  scroll-snap-type: x mandatory;
+}
+
+@media (min-width: 900px) { 
+  .list {
+    display:grid;
+    grid-template-columns: auto auto auto;
+  }
+
+}
+
+/* cert, projects cards*/
+
+.expandable-card {
   background: #ffffff;
+  min-width: 250px;
   border-radius: var(--border-radius);
   padding: 24px;
   margin: 10px;
+  transition: background 0.2s ease, transform 0.1s ease, box-shadow 0.3s ease;
+  
+}
+
+.expandable-card img{
+  height: auto;       /* Fill the height constraint */
+  max-height: 400px;
+  width: 100%;        /* Fill the width of the card */
+  object-fit: contain;  /* Maintains aspect ratio by cropping instead of stretching */
 
 }
 
-.cert-card:hover {
+
+
+.expandable-card:hover {
   box-shadow: 0 6px 12px rgba(0,0,0,0.1);
-  transition: background 0.2s ease, transform 0.1s ease;
-  background-color: rgb(214, 217, 219);
+  background-color: var(--color-hover);
 }
 
-.cert-card h2 {
+.expandable-card h2 {
   margin-top: 0;
   margin-bottom: 12px;
   color: var(--color-primary-blue);
 }
 
-.cert-short-desc {
-  color: #555;
+.card-short-desc {
+  color: var(--color-font-desc);
   line-height: 1.5;
   margin-bottom: 20px;
 }
 
-/* Make it highly visible that this is clickable */
 .show-more-btn {
-  background: #0066cc;
+  background: #1a3a91;
   color: white;
   border: none;
   border-radius: var(--border-radius);
@@ -200,97 +288,55 @@ justify-content: center;
   transition: transform 0.3s ease;
 }
 
-/* Hidden by default */
-.cert-more-info {
+.card-more-info {
   max-height: 0;
   overflow: hidden;
   opacity: 0;
   transition: max-height 0.4s ease, opacity 0.4s ease, margin-top 0.4s ease;
 }
 
-.cert-more-info p {
+.card-more-info p {
   color: #333;
   line-height: 1.6;
   padding-top: 10px;
   border-top: 1px solid #eee;
 }
 
-/* Classes added by JavaScript when clicked */
-.cert-card.active .cert-more-info {
-  max-height: 200px; /* Adjust if your text is very long */
+.expandable-card.active .card-more-info {
+  max-height: 300px;
   opacity: 1;
   margin-top: 16px;
 }
 
-
-
-
-
-/* Section Layout */
-.portfolio-section {
-  padding: 40px 20px;
-  max-width: 1200px;
-  margin: 0 auto;
-  font-family: sans-serif;
+.expandable-card.active .show-more-btn .icon {
+  transform: rotate(180deg);
 }
 
-.section-heading {
-  text-align: center;
-  font-size: 2rem;
-  color: #1a1a1a;
-  margin-bottom: 30px;
+#project-section{
+  
 }
 
-/* CSS Grid for side-by-side cards on larger screens */
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 20px;
-}
-
-/* Project Card Base */
+/* ===== Project card: only what differs from a cert card ===== */
 .project-card {
-  background: #ffffff;
-  border: 1px solid #e0e0e0;
-  border-radius: 8px;
-  padding: 24px;
-  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-  transition: box-shadow 0.3s ease;
   display: flex;
   flex-direction: column;
 }
 
-.project-card:hover {
-  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+.project-card .card-short-desc {
+  flex-grow: 1; /* pushes actions row to the bottom evenly */
 }
 
-.project-card h2 {
-  margin-top: 0;
-  margin-bottom: 12px;
-  font-size: 1.4rem;
-  color: #1a1a1a;
-}
-
-.project-short-desc {
-  color: #555;
-  line-height: 1.5;
-  margin-bottom: 20px;
-  flex-grow: 1; /* Pushes the buttons to the bottom evenly */
-}
-
-/* Button Layout Container */
 .project-actions {
   display: flex;
   gap: 10px;
-  flex-wrap: wrap; /* Prevents squishing on very small screens */
+  flex-wrap: wrap;
 }
 
-/* GitHub Button Styling */
 .github-btn {
-  background: #24292e; /* Classic GitHub dark gray */
+  background: #24292e;
   color: white;
   text-decoration: none;
-  border-radius: 4px;
+  border-radius: var(--border-radius);
   padding: 10px 16px;
   font-size: 0.95rem;
   font-weight: bold;
@@ -302,55 +348,131 @@ justify-content: center;
   background: #000000;
 }
 
-/* Reusing the Show More Button styles */
-.show-more-btn {
-  background: #0066cc;
+.linkedin-btn {
+  background: #0a66c2;
   color: white;
-  border: none;
-  border-radius: 4px;
+  text-decoration: none;
+  border-radius: var(--border-radius);
   padding: 10px 16px;
   font-size: 0.95rem;
   font-weight: bold;
-  cursor: pointer;
+  transition: background 0.2s ease;
+  display: inline-block;
+}
+
+.linkedin-btn:hover {
+  background: #000000;
+}
+.leetcode-btn {
+  background: #c28b0a;
+  color: white;
+  text-decoration: none;
+  border-radius: var(--border-radius);
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  transition: background 0.2s ease;
+  display: inline-block;
+}
+
+.leetcode-btn:hover {
+  background: #000000;
+}
+
+.email-btn{
+
+}
+
+.about-card:hover, .contact-card:hover{
+  background-color: #ffffff;
+}
+
+
+.site-footer {
+  background-color: #1a1a1a; 
+  color: var(--color-font-white);
+  padding: 30px 20px;
+  margin-top: 40px; 
+}
+
+.footer-content {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 8px;
-  transition: background 0.2s ease, transform 0.1s ease;
+  gap: 16px;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
-.show-more-btn:hover {
-  background: #0052a3;
+.footer-content p {
+  margin: 0;
+  color: #aaa;
+  font-size: 0.9rem;
 }
 
-.show-more-btn .icon {
-  transition: transform 0.3s ease;
+.footer-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
-/* Hidden More Info Section */
-.project-more-info {
-  max-height: 0;
-  overflow: hidden;
-  opacity: 0;
-  transition: max-height 0.4s ease, opacity 0.4s ease, margin-top 0.4s ease;
+.footer-links a {
+  color: var(--color-font-white);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: bold;
+  transition: color 0.2s ease;
 }
 
-.project-more-info p {
-  color: #333;
-  line-height: 1.6;
-  padding-top: 15px;
-  border-top: 1px solid #eee;
+.footer-links a:hover {
+  color: var(--color-primary-blue);
+  text-decoration: underline;
 }
 
-/* Active State (Toggled by JS) */
-.project-card.active .project-more-info {
-  max-height: 300px;
-  opacity: 1;
-  margin-top: 16px;
-}
-
-.project-card.active .show-more-btn .icon {
-  transform: rotate(180deg);
+@media (min-width: 600px) {
+  .footer-content {
+    flex-direction: row;
+    justify-content: space-between;
+  }
 }
 
 
+@media (max-width: 380px) {
+  #cert-section, #project-section {
+    position: relative;
+  }
 
+  #cert-section::before, #project-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 60px;
+    background: linear-gradient(to right, transparent, rgba(0, 0, 0, 0.306));
+    pointer-events: none;
+    z-index: 2;
+    border-top-right-radius: var(--border-radius);
+    border-bottom-right-radius: var(--border-radius);
+  }
+
+
+  #cert-section::after, #project-section::after {
+    content: '➔';
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    color: black;
+    font-size: 1.6rem;
+    opacity: 0.7;
+    pointer-events: none;
+    animation: swipeHint 1.6s infinite ease-in-out;
+    z-index: 3;
+  }
+
+  @keyframes swipeHint {
+    0%, 100% { transform: translateX(0); opacity: 0.5; }
+    50% { transform: translateX(6px); opacity: 1; }
+  }
+}

@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wojciech Gładysz</title>
-    <meta name="robots" content="noindex, nofollow">
+    <meta name="robots" content="index, follow">
 
     <meta name="description" content="Wojciech Gładysz - IT, Cybersecurity, Data Analysis.">
     <meta name="keywords" content="Wojciech Gładysz, CV, portfolio, IT, Cybersecurity, Data Analysis">
@@ -14,16 +14,15 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="Wojciech Gładysz – CV">
     <meta property="og:description" content="CV Wojciech Gładysz – [Cybersecurity].">
-    <meta property="og:image" content="https://twojadomena.pl/og-image.jpg">
     <meta property="og:url" content="https://wojciechgladysz.com/">
     <meta property="og:locale" content="en_EN">
  
-    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
     <link rel="stylesheet" href="style.css">
-    <!-- inter font -->
-     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
 
 </head>
 <body>
@@ -33,162 +32,176 @@
     </div>
     <ul id="nav-links">
         <li><a href="#hero">Home</a></li>
+        <li><a href="#cert-section">My Certifications</a></li>
+        <li><a href="#project-section">My Projects</a></li>
         <li><a href="#about">About Me</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><span style="font-weight: bold;"><a href="#contact">Contact Me!</a></li></li>
     </ul>
 </nav>
 
     <header id="hero">
         <img id="hero-bg" src="/images/imageofme3.png" alt="Picture of Me with a City background" fetchpriority="high" />
         <div id="hero-content">
-            <h1>Hey, i am Wojciech Gładysz</h1>
-            <p>I am pursuing a Master's degree in Cybersecurity. By day, I work as a Power BI Analyst.</p>
+            <h1>Hey, i am <span class="no-break">Wojciech Gładysz</span></h1>
+            <p>Poznań University of Technology student pursuing a Master's degree in Cybersecurity. By day, I work as a Power BI Analyst.</p>
         </div>
 
     </header>
-    <div id="cert-section">
-    <h2>
-            My Certifications
-            </h2>
-    <div id="cert-list">
+    <section id="cert-section" class="skills-section">
+      <h2 style="color: var(--color-font-white);">My Certifications</h2>
+    <div class="list">
             
-        <div class="cert-card">
+        <div class="expandable-card cert-card">
   <h2>TryHackMe Cyber Security 101</h2>
-  <p class="cert-short-desc">Foundational knowledge bridging offensive hacking techniques and defensive monitoring strategies.</p>
+  <p class="card-short-desc">Foundational knowledge bridging offensive hacking techniques and defensive monitoring strategies.</p>
   
   <button class="show-more-btn" aria-expanded="false">
     Show More Info <span class="icon">↓</span>
   </button>
   
-  <div class="cert-more-info">
+  <div class="card-more-info">
     <p>Covered networking, Linux command-line, web security, and cryptography. Gained hands-on experience identifying vulnerabilities and understanding basic Security Operations Center (SOC) procedures.</p>
+    <p><a href="https://tryhackme.com/path/outline/cybersecurity101" target="_blank" >More info about this certification</a></p>
   </div>
 </div>
 
 <!-- Certification 2 -->
-<div class="cert-card">
+<div class="expandable-card cert-card">
   <h2>TryHackMe Jr Penetration Tester</h2>
-  <p class="cert-short-desc">Practical offensive security path focused on identifying and exploiting infrastructure and web application vulnerabilities.</p>
+  <p class="card-short-desc">Practical offensive security path focused on identifying and exploiting infrastructure and web application vulnerabilities.</p>
   
   <button class="show-more-btn" aria-expanded="false">
     Show More Info <span class="icon">↓</span>
   </button>
   
-  <div class="cert-more-info">
+  <div class="card-more-info">
     <p>Mastered tools like Nmap and Burp Suite. Conducted manual testing and automated scanning for critical flaws like SQL Injection, XSS, and IDOR while following industry-standard penetration testing frameworks.</p>
+    <p><a href="https://tryhackme.com/path/outline/jrpenetrationtester" target="_blank" >More info about this certification</a></p>
   </div>
+    
 </div>
 
 <!-- Certification 3 -->
-<div class="cert-card">
+<div class="expandable-card cert-card">
   <h2>TryHackMe SOC Level 1</h2>
-  <p class="cert-short-desc">Operational defensive security training for detecting, analyzing, and responding to cyber threats.</p>
+  <p class="card-short-desc">Operational defensive security training for detecting, analyzing, and responding to cyber threats.</p>
   
   <button class="show-more-btn" aria-expanded="false">
     Show More Info <span class="icon">↓</span>
   </button>
   
-  <div class="cert-more-info">
+  <div class="card-more-info">
     <p>Hands-on experience with SIEM platforms (Splunk, Elastic), Endpoint Detection and Response (EDR), network traffic analysis, and alert triage. Applied frameworks like MITRE ATT&CK to investigate real-world phishing and malware scenarios.</p>
+    <p><a href="https://tryhackme.com/path/outline/soclevel1" target="_blank" >More info about this certification</a></p>
   </div>
 </div>
 
 <!-- Certification 4 -->
-<div class="cert-card">
+<div class="expandable-card cert-card">
   <h2>Cisco IT Essentials</h2>
-  <p class="cert-short-desc">Comprehensive foundation in computer hardware, software, and fundamental IT troubleshooting.</p>
+  <p class="card-short-desc">Comprehensive foundation in computer hardware, software, and fundamental IT troubleshooting.</p>
   
   <button class="show-more-btn" aria-expanded="false">
     Show More Info <span class="icon">↓</span>
   </button>
   
-  <div class="cert-more-info">
+  <div class="card-more-info">
     <p>Developed practical skills in assembling computers, installing operating systems, and troubleshooting hardware and software issues. Explored basic network connectivity and foundational security concepts.</p>
   </div>
 </div>
 
 <!-- Certification 5 -->
-<div class="cert-card">
+<div class="expandable-card cert-card">
   <h2>Cisco Networking Basics</h2>
-  <p class="cert-short-desc">Foundational understanding of network architectures, models, and data routing protocols.</p>
+  <p class="card-short-desc">Foundational understanding of network architectures, models, and data routing protocols.</p>
   
   <button class="show-more-btn" aria-expanded="false">
     Show More Info <span class="icon">↓</span>
   </button>
   
-  <div class="cert-more-info">
+  <div class="card-more-info">
     <p>Learned how data travels across the internet, the function of key network components (routers, switches), and the OSI and TCP/IP models. Configured basic local area networks (LANs) and implemented basic network security.</p>
   </div>
 </div>
 
 <!-- Certification 6 -->
-<div class="cert-card">
+<div class="expandable-card cert-card">
   <h2>Power BI - Santander Open Academy</h2>
-  <p class="cert-short-desc">Data analysis and visualization certification focused on turning raw data into actionable insights.</p>
+  <p class="card-short-desc">Data analysis and visualization certification focused on turning raw data into actionable insights.</p>
   
   <button class="show-more-btn" aria-expanded="false">
     Show More Info <span class="icon">↓</span>
   </button>
   
-  <div class="cert-more-info">
+  <div class="card-more-info">
     <p>Learned to clean and transform data using the Power Query editor, model relationships, and build interactive dashboards to identify trends, performance metrics, and bottlenecks.</p>
   </div>
 </div>
     </div>
-    </div>
+  </section>
 
-    <section id="projects" class="portfolio-section">
-  <h1 class="section-heading">My Projects</h1>
-  
-  <div class="projects-grid">
+    <section id="project-section" class="skills-section">
+    <h2>My projects</h2>
+
+  <div class="list">
     
-    <!-- Project 1: Falling Sand -->
-    <div class="project-card">
+  <!-- Project 1: Falling Sand -->
+    <div class="expandable-card project-card">
       <h2>Falling Sand Simulation</h2>
-      <p class="project-short-desc">A particle-based physics simulation replicating classic cellular automata mechanics.</p>
+
+      <img src="/images/fallingsand.gif" alt="gif showcasing how sand is falling in game">
+
+      <p class="card-short-desc">A simple and colorful falling sand simulator built with Python.</p>
       
       <div class="project-actions">
         <a href="https://github.com/ThrillMan/FallingSand" target="_blank" class="github-btn">View on GitHub</a>
         <button class="show-more-btn" aria-expanded="false">
-          More Info <span class="icon">↓</span>
+          Show More Info <span class="icon">↓</span>
         </button>
       </div>
       
-      <div class="project-more-info">
-        <p>Engineered a grid-based environment where particles (like sand, water, and solid walls) interact according to specific physics rules, densities, and collision logic. Focuses on performance optimization and rendering loops to ensure smooth particle behavior.</p>
+      <div class="card-more-info">
+        <p>Developed using Python and the PyGame library. The project focuses on rendering a smooth, grid-based particle simulation where different colors of sand fall and stack dynamically.</p>
       </div>
     </div>
 
     <!-- Project 2: Virtual Alcohol Gallery -->
-    <div class="project-card">
+    <div class="expandable-card project-card">
       <h2>Virtual Alcohol Gallery</h2>
-      <p class="project-short-desc">An interactive digital catalog designed for browsing, filtering, and discovering beverages.</p>
+      <img src="/images/3d.png" alt="image showcasing how 3d game looks like">
+      <p class="card-short-desc">A 3D OpenGL interactive gallery featuring movement, drinking mechanics, and visual distortion effects.</p>
       
       <div class="project-actions">
         <a href="https://github.com/ThrillMan/Virtual-alcohol-gallery" target="_blank" class="github-btn">View on GitHub</a>
         <button class="show-more-btn" aria-expanded="false">
-          More Info <span class="icon">↓</span>
+          Show More Info <span class="icon">↓</span>
         </button>
       </div>
       
-      <div class="project-more-info">
-        <p>Built a responsive user interface to dynamically display a curated collection of drinks. Implemented data structures to handle categories, descriptions, and imagery, providing a seamless and visually appealing user experience.</p>
+      <div class="card-more-info">
+        <p>Built for a Computer Graphics and Visualization course using C++ and OpenGL. It utilizes GLFW, GLEW, and custom GLSL shaders to simulate intoxication through screen distortions and impaired controls when the player drinks, alongside a smoking mechanic.</p>
       </div>
     </div>
 
     <!-- Project 3: MyPaint -->
-    <div class="project-card">
-      <h2>MyPaint Clone</h2>
-      <p class="project-short-desc">A custom digital drawing application equipped with interactive canvas manipulation tools.</p>
+    <div class="expandable-card project-card">
+      <h2>Drawing App</h2>
+      <img src="/images/paint.png" alt="image showcasing how paint application interface looks like">
+      <p class="card-short-desc">A digital drawing application built in Python featuring standard painting tools.</p>
       
       <div class="project-actions">
         <a href="https://github.com/ThrillMan/MyPaint" target="_blank" class="github-btn">View on GitHub</a>
         <button class="show-more-btn" aria-expanded="false">
-          More Info <span class="icon">↓</span>
+          Show More Info <span class="icon">↓</span>
         </button>
       </div>
       
-      <div class="project-more-info">
+      <div class="card-more-info">
+        <p>Developed as a project to learn and practice using the Tkinter library. Features include variable pencil sizes, a color picker with an eyedropper tool, a paint bucket for filling enclosed areas, an undo function, and the ability to open and save artwork.</p>
+      </div>
+    </div>
+      
+      <div class="card-more-info">
         <p>Developed an interactive workspace allowing users to draw, erase, and customize graphics in real-time. Features include state management for the canvas, adjustable brush sizes, color picking, and clearing functionalities.</p>
       </div>
     </div>
@@ -196,13 +209,72 @@
   </div>
 </section>
 
-    <h1>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Doloribus ipsum asperiores temporibus reprehenderit in possimus deserunt natus ea neque at, provident numquam excepturi mollitia minus incidunt quos nobis fugiat soluta!</h1>
-    <h2>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Temporibus sed commodi at sunt harum, reiciendis fuga illo assumenda cumque tenetur eius ut impedit ullam dicta veniam, minima nobis quod incidunt.</h2>
-    <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam voluptatem at aliquam odit ex, obcaecati labore esse mollitia, eius repellendus dolorem soluta assumenda autem error distinctio voluptatum repudiandae id exercitationem.
-    </h3>
-    <h4>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta fuga vitae doloremque consequuntur delectus suscipit blanditiis minus quae, iure aspernatur quasi quas! Hic ut commodi culpa provident maxime doloribus non!</h4>
-    <h5>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Libero voluptate maxime, vel, harum quam quia, accusantium quidem tenetur animi quis omnis facere vitae? Velit nam pariatur odio fugit dolore fugiat!</h5>
-    <h6>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus eos quae molestias. Earum nobis magnam qui optio dicta veritatis nulla perferendis eveniet molestias cum vero, sapiente accusamus doloribus blanditiis aut?</h6>
+<!-- About Section -->
+    <section id="about" class="skills-section">
+        <h2 style="color: var(--color-font-white);">About Me</h2>
+        
+        <div class="expandable-card about-card">
+          <h3>General info</h3>
+            <p class="card-short-desc">
+                I am a passionate IT professional interested in Data Analysis, Cybersecurity and Computer science in general. I am constantly expanding my knowledge in cybersecurity, eagerly exploring both defensive and offensive concepts as I build my expertise using platform like TryHackMe or HackTheBox.
+            </p>
+            <p class="card-short-desc">What i enjoy in Cybersecurity is how much more you can learn about how computers and technology operate!</p>
+            <h3>Education</h3>
+            <p class="card-short-desc">I hold a Bachelor of Engineering in Information Technology from Poznań University of Technology, right now i am doing my master's degree in Cybersecurity there</p>
+            <h3>Current job</h3>
+            <p class="card-short-desc">
+    As a Power BI Analyst, I transform complex data from the Business Central ERP into actionable business insights. Using DAX, Power Query and Power BI interface, I build interactive dashboards and automate reporting workflows to drive informed decision-making.
+</p>
+<h3>Fun stuff</h3>
+<p class="card-short-desc" style="margin-bottom: 0;">Besides tech, I love mountains! In the photo, behind me, you can see the city of Bilbao as well as Mount Pagasarri, which I had the pleasure of hiking. :)
+            </p>
+        </div>
+    </section>
+
+<!-- Contact Section -->
+<section id="contact" class="skills-section">
+  <h2 style="color: var(--color-font-white);">Let's Connect</h2>
+  
+  <div class="expandable-card contact-card">
+    <p class="card-short-desc">I am currently open to new opportunities. Whether you have a question, a project proposition, or just want to say hi, feel free to reach out!</p>
+    
+<ul class="contact-details">
+  <li>
+    <strong>Email:</strong>
+    <span id="email-wrap">
+      <button type="button" id="email-btn" class = "show-more-btn" onclick="email()">Click to show email</button>
+    </span>
+  </li>
+  <li>
+    <strong>Location:</strong> Poznań, Poland
+  </li>
+</ul>
+
+    <div class="project-actions">
+      <a href="https://github.com/ThrillMan" target="_blank" class="github-btn">
+        View GitHub
+      </a>
+      <a href="https://www.linkedin.com/in/wojciechgladysz/" target="_blank" class="linkedin-btn">
+        View LinkedIn
+      </a>
+      <a href="https://leetcode.com/u/grandtake/" target="_blank" class="leetcode-btn">
+      View LeetCode
+      </a>
+    </div>
+  </div>
+</section>
+<!-- Footer Section -->
+<footer class="site-footer">
+    <div class="footer-content">
+        <p>2026 Wojciech Gładysz.</p>
+        <div class="footer-links">
+            <a href="#hero">↑ Back to Top</a>
+            <a href="https://github.com/ThrillMan" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/wojciechgladysz/" target="_blank">LinkedIn</a>
+            <a href="https://leetcode.com/u/grandtake/" target="_blank">LeetCode</a>
+        </div>
+    </div>
+</footer>
 <script src="app.js"></script>
 </body>
 </html>
