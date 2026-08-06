@@ -221,6 +221,31 @@ background-color: var(--color-primary-blue);
     grid-template-columns: auto auto auto;
   }
 
+  #project-section .list .project-card:nth-child(n+4) {
+    display: none;
+  }
+
+  #project-section .list.show-all .project-card:nth-child(n+4) {
+    display: block;
+  }
+}
+
+@media (max-width: 900px) {
+  .show-more-projects-container {
+    display: none !important;
+  }
+}
+
+.show-more-projects-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+  width: 100%;
+}
+
+.main-show-more-btn {
+  padding: 12px 24px;
+  font-size: 1.1rem;
 }
 
 /* cert, projects cards*/

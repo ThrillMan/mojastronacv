@@ -23,7 +23,6 @@ document.addEventListener('DOMContentLoaded', () => {
       const isExpanded = card.classList.contains('active');
       this.setAttribute('aria-expanded', isExpanded);
       
-      // Optional: Change button text
       if (isExpanded) {
         this.innerHTML = 'Show Less Info <span class="icon">↑</span>';
       } else {
@@ -31,6 +30,26 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
+
+  const showMoreProjectsBtn = document.getElementById('show-more-projects-btn');
+  const projectList = document.querySelector('#project-section .list');
+  
+  if (showMoreProjectsBtn && projectList) {
+    showMoreProjectsBtn.addEventListener('click', function() {
+      projectList.classList.toggle('show-all');
+      // Update accessibility attributes
+      const isExpanded = projectList.classList.contains('show-all');
+      this.setAttribute('aria-expanded', isExpanded);
+
+      if (projectList.classList.contains('show-all')) {
+        this.textContent = 'Show Less Projects';
+      } else {
+        this.textContent = 'Show More Projects';
+        // Scroll back to the projects section when closing the list
+        document.getElementById('project-section').scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  }
 });
 
 const email = function(){
