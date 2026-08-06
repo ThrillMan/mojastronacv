@@ -9,6 +9,7 @@ window.addEventListener('scroll', () => {
   });
 
 document.addEventListener('DOMContentLoaded', () => {
+
   const buttons = document.querySelectorAll('.show-more-btn');
 
   buttons.forEach(button => {
