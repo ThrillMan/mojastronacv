@@ -198,6 +198,7 @@ background-color: var(--color-primary-blue);
   justify-content: center;
   color:var(--color-font-white);
 }
+
 #cert-section{
 
 }
@@ -239,7 +240,7 @@ background-color: var(--color-primary-blue);
   max-height: 400px;
   width: 100%;        /* Fill the width of the card */
   object-fit: contain;  /* Maintains aspect ratio by cropping instead of stretching */
-
+  padding-top: 1.2rem;
 }
 
 
@@ -250,6 +251,11 @@ background-color: var(--color-primary-blue);
 }
 
 .expandable-card h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: var(--color-primary-blue);
+}
+.expandable-card h3 {
   margin-top: 0;
   margin-bottom: 12px;
   color: var(--color-primary-blue);

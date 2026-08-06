@@ -42,7 +42,7 @@
     <header id="hero">
         <img id="hero-bg" src="/images/imageofme3.png" alt="Picture of Me with a City background" fetchpriority="high" />
         <div id="hero-content">
-            <h1>Hey, i am <span class="no-break">Wojciech Gładysz</span></h1>
+            <h1>Hey, I am <span class="no-break">Wojciech Gładysz</span></h1>
             <p>Poznań University of Technology student pursuing a Master's degree in Cybersecurity. By day, I work as a Power BI Analyst.</p>
         </div>
 
@@ -52,7 +52,7 @@
     <div class="list">
             
         <div class="expandable-card cert-card">
-  <h2>TryHackMe Cyber Security 101</h2>
+  <h3>TryHackMe Cyber Security 101</h3>
   <p class="card-short-desc">Foundational knowledge bridging offensive hacking techniques and defensive monitoring strategies.</p>
   
   <button class="show-more-btn" aria-expanded="false">
@@ -67,7 +67,7 @@
 
 <!-- Certification 2 -->
 <div class="expandable-card cert-card">
-  <h2>TryHackMe Jr Penetration Tester</h2>
+  <h3>TryHackMe Jr Penetration Tester</h3>
   <p class="card-short-desc">Practical offensive security path focused on identifying and exploiting infrastructure and web application vulnerabilities.</p>
   
   <button class="show-more-btn" aria-expanded="false">
@@ -83,7 +83,7 @@
 
 <!-- Certification 3 -->
 <div class="expandable-card cert-card">
-  <h2>TryHackMe SOC Level 1</h2>
+  <h3>TryHackMe SOC Level 1</h3>
   <p class="card-short-desc">Operational defensive security training for detecting, analyzing, and responding to cyber threats.</p>
   
   <button class="show-more-btn" aria-expanded="false">
@@ -98,7 +98,7 @@
 
 <!-- Certification 4 -->
 <div class="expandable-card cert-card">
-  <h2>Cisco IT Essentials</h2>
+  <h3>Cisco IT Essentials</h3>
   <p class="card-short-desc">Comprehensive foundation in computer hardware, software, and fundamental IT troubleshooting.</p>
   
   <button class="show-more-btn" aria-expanded="false">
@@ -112,7 +112,7 @@
 
 <!-- Certification 5 -->
 <div class="expandable-card cert-card">
-  <h2>Cisco Networking Basics</h2>
+  <h3>Cisco Networking Basics</h3>
   <p class="card-short-desc">Foundational understanding of network architectures, models, and data routing protocols.</p>
   
   <button class="show-more-btn" aria-expanded="false">
@@ -126,7 +126,7 @@
 
 <!-- Certification 6 -->
 <div class="expandable-card cert-card">
-  <h2>Power BI - Santander Open Academy</h2>
+  <h3>Power BI - Santander Open Academy</h3>
   <p class="card-short-desc">Data analysis and visualization certification focused on turning raw data into actionable insights.</p>
   
   <button class="show-more-btn" aria-expanded="false">
@@ -144,10 +144,68 @@
     <h2>My projects</h2>
 
   <div class="list">
-    
-  <!-- Project 1: Falling Sand -->
+    <!-- Project hackaton -->
+      <div class="expandable-card project-card">
+      <h3>STAYSEE - Hackton project</h3>
+      <img src="/images/hakaton.jpeg" alt="image showing me and my team working on this hackaton project">
+          <p class="card-short-desc">A zero-trust supply chain security tool that uses eBPF kernel monitoring to catch malicious code hidden in Go dependencies during testing.</p>
+          
+          <div class="project-actions">
+            <a href="https://github.com/ThrillMan/PUTCyberDaysHackathon"
+  target="_blank" class="github-btn">View on GitHub</a>
+  <a href="https://www.linkedin.com/posts/tomaszjagielka_24-hours-and-a-sleepless-night-later-it-ugcPost-7449588425009311744-Z3zY" target="_blank" class="linkedin-btn">View post on LinkedIn</a>
+            <button class="show-more-btn" aria-expanded="false">
+              Show More Info <span class="icon">↓</span>
+            </button>
+          </div>
+          
+          <div class="card-more-info">
+            <p>Built for the PUT Cyber Days Hackathon. STAYSEE turns your existing Go test suite into a deterministic security policy. Instead of relying on traditional signature-based scanners that miss dormant malware,
+               it uses eBPF (Tetragon) to intercept system calls, file access, and network operations at the kernel level. This builds a trusted behavioral baseline for your workloads, instantly flagging supply-chain anomalies.</p>
+          </div>
+        </div>
+  
+
+    <!-- IoT Project -->     
     <div class="expandable-card project-card">
-      <h2>Falling Sand Simulation</h2>
+      <h3>Secure IoT Weather Station</h3>
+      <img src="/images/raspberrypi.png" alt="raspberry pi logo">
+      <p class="card-short-desc">A secure IoT weather station built with an ESP32 and a Raspberry Pi, developed as part of an international IoT security program.</p>
+
+      <div class="project-actions">
+        <a href="https://github.com/ThrillMan/weatherstation-main" target="_blank" class="github-btn">View on GitHub</a>
+         <a href="https://www.linkedin.com/posts/wojciechgladysz_last-week-i-had-the-absolute-pleasure-of-share-7462607784753299457-JDg3/" target="_blank" class="linkedin-btn">View post on LinkedIn</a>
+        <button class="show-more-btn" aria-expanded="false">
+          Show More Info <span class="icon">↓</span>
+        </button>
+      </div>
+      
+      <div class="card-more-info">
+        <p>An environmental monitoring system where an ESP32 gathers sensor data and transmits it wirelessly to a Raspberry Pi running a local Flask server. 
+          Developed in collaboration with an international team (UMONS & PUT), the project emphasizes IoT security architecture. It features lightweight protection mechanisms,
+           a deployed Cowrie honeypot, and controlled vulnerabilities (such as SQL Injection) designed for Blue/Red Team ethical hacking exercises.</p>
+      </div>
+</div>
+    <!-- Project Virtual Alcohol Gallery -->
+    <div class="expandable-card project-card">
+      <h3>Virtual Alcohol Gallery</h3>
+      <img src="/images/3d.png" alt="image showcasing how 3d game looks like">
+      <p class="card-short-desc">A 3D OpenGL interactive gallery featuring movement, drinking mechanics, and visual distortion effects.</p>
+      
+      <div class="project-actions">
+        <a href="https://github.com/ThrillMan/Virtual-alcohol-gallery" target="_blank" class="github-btn">View on GitHub</a>
+        <button class="show-more-btn" aria-expanded="false">
+          Show More Info <span class="icon">↓</span>
+        </button>
+      </div>
+      
+      <div class="card-more-info">
+        <p>Built for a Computer Graphics and Visualization course using C++ and OpenGL. It utilizes GLFW, GLEW, and custom GLSL shaders to simulate intoxication through screen distortions and impaired controls when the player drinks, alongside a smoking mechanic.</p>
+      </div>
+    </div>
+<!-- Project Falling Sand -->
+    <div class="expandable-card project-card">
+      <h3>Falling Sand Simulation</h3>
 
       <img src="/images/fallingsand.gif" alt="gif showcasing how sand is falling in game">
 
@@ -164,28 +222,9 @@
         <p>Developed using Python and the PyGame library. The project focuses on rendering a smooth, grid-based particle simulation where different colors of sand fall and stack dynamically.</p>
       </div>
     </div>
-
-    <!-- Project 2: Virtual Alcohol Gallery -->
+    <!-- Project MyPaint -->
     <div class="expandable-card project-card">
-      <h2>Virtual Alcohol Gallery</h2>
-      <img src="/images/3d.png" alt="image showcasing how 3d game looks like">
-      <p class="card-short-desc">A 3D OpenGL interactive gallery featuring movement, drinking mechanics, and visual distortion effects.</p>
-      
-      <div class="project-actions">
-        <a href="https://github.com/ThrillMan/Virtual-alcohol-gallery" target="_blank" class="github-btn">View on GitHub</a>
-        <button class="show-more-btn" aria-expanded="false">
-          Show More Info <span class="icon">↓</span>
-        </button>
-      </div>
-      
-      <div class="card-more-info">
-        <p>Built for a Computer Graphics and Visualization course using C++ and OpenGL. It utilizes GLFW, GLEW, and custom GLSL shaders to simulate intoxication through screen distortions and impaired controls when the player drinks, alongside a smoking mechanic.</p>
-      </div>
-    </div>
-
-    <!-- Project 3: MyPaint -->
-    <div class="expandable-card project-card">
-      <h2>Drawing App</h2>
+      <h3>Drawing App</h3>
       <img src="/images/paint.png" alt="image showcasing how paint application interface looks like">
       <p class="card-short-desc">A digital drawing application built in Python featuring standard painting tools.</p>
       
@@ -195,17 +234,61 @@
           Show More Info <span class="icon">↓</span>
         </button>
       </div>
-      
-      <div class="card-more-info">
-        <p>Developed as a project to learn and practice using the Tkinter library. Features include variable pencil sizes, a color picker with an eyedropper tool, a paint bucket for filling enclosed areas, an undo function, and the ability to open and save artwork.</p>
+        <div class="card-more-info">
+          <p>Developed as a project to learn and practice using the Tkinter library. Features include variable pencil sizes, a color picker with an eyedropper tool, a paint bucket for filling enclosed areas, an undo function, and the ability to open and save artwork.</p>
+        </div>
       </div>
-    </div>
-      
-      <div class="card-more-info">
-        <p>Developed an interactive workspace allowing users to draw, erase, and customize graphics in real-time. Features include state management for the canvas, adjustable brush sizes, color picking, and clearing functionalities.</p>
-      </div>
-    </div>
 
+
+
+       <!-- LSB Steganography Project -->                                                                                                                                                                                                             
+    <div class="expandable-card project-card">                                                                                                                                                                                                     
+      <h3>LSB Steganography & Steganalysis</h3>                                                                                                                                                                                                    
+      <img src="/images/lsb_detect.png" alt="image showcasing the steganography web application interface">                                                                                                                                        
+      <p class="card-short-desc">A full-stack Streamlit web application demonstrating LSB image steganography, perceptual distortion metrics (MSE & PSNR), and advanced statistical steganalysis techniques.</p>                                   
+                                                                                                                                                                                                                                                   
+      <div class="project-actions">                                                                                                                                                                                                                
+        <a href="https://github.com/ThrillMan/lsb_detect" target="_blank" class="github-btn">View on GitHub</a>                                                                                                                                    
+        <button class="show-more-btn" aria-expanded="false">                                                                                                                                                                                       
+          Show More Info <span class="icon">↓</span>                                                                                                                                                                                               
+        </button>                                                                                                                                                                                                                                  
+      </div>                                                                                                                                                                                                                                       
+                                                                                                                                                                                                                                                   
+      <div class="card-more-info">                                                                                                                                                                                                                 
+        <p>This educational tool provides hands-on experience with information hiding and detection. It allows users to embed and extract secret messages from lossless images while visualizing the perceptual and statistical impact. The        
+  application features distortion metric calculations (MSE & PSNR), pixel intensity histogram comparisons, LSB bit-plane visualizations, and implements advanced detection algorithms like the Chi-Square Pairs-of-Values (PoV) test and RS        
+  Analysis to detect hidden data.</p>                                                                                                                                                                                                              
+      </div>                                                                                                                                                                                                                                       
+    </div>       
+
+
+      <!-- CHESS project -->     
+      <div class="expandable-card project-card">                                                     
+      <h3>Chess Game</h3>                                                                          
+      <img src="/images/chess.png" alt="screenshot of the chess game interface showing a           
+  checkmate">                                                                                      
+      <p class="card-short-desc">A fully functional classic chess game built in C using the SDL2   
+  library.</p>                                                                                     
+                                                                                                   
+      <div class="project-actions">                                                                
+        <a href="https://github.com/ThrillMan/Chess" target="_blank" class="github-btn">View on
+  GitHub</a>
+        <button class="show-more-btn" aria-expanded="false">
+          Show More Info <span class="icon">↓</span>
+        </button>
+      </div>
+      
+      <div class="card-more-info">
+        <p>Developed as a project to practice C programming and game development logic. It uses the
+  SDL2 library for rendering window graphics, managing custom piece textures, and handling user    
+  inputs, complete with an interactive turn indicator.</p>
+      </div>
+    </div>
+  
+    
+
+      
+      
   </div>
 </section>
 
