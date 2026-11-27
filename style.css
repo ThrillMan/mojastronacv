@@ -95,6 +95,7 @@ nav li{
 nav li a {
     color: var(--color-font-white);
     text-decoration: none;
+    white-space: nowrap
 }
 nav li a:hover{
     color: var(--color-font-white);
@@ -140,7 +141,7 @@ nav.scrolled li {
   height: 100%;
   max-width: 1203px;
   object-fit: cover;
- object-position: top left;
+ object-position: left center;
   z-index: -1;
 border-top-left-radius: var(--border-radius);
 border-bottom-left-radius: var(--border-radius);

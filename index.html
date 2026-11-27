@@ -40,7 +40,7 @@
 </nav>
 
     <header id="hero">
-        <img id="hero-bg" src="/images/imageofme3.png" alt="Picture of Me with a City background" fetchpriority="high" />
+        <img id="hero-bg" src="/images/imageofme4.png" alt="Picture of Me with a City background" fetchpriority="high" />
         <div id="hero-content">
             <h1>Hey, I am <span class="no-break">Wojciech Gładysz</span></h1>
             <p>Poznań University of Technology student pursuing a Master's degree in Cybersecurity. By day, I work as a Power BI Analyst.</p>
@@ -186,6 +186,27 @@
            a deployed Cowrie honeypot, and controlled vulnerabilities (such as SQL Injection) designed for Blue/Red Team ethical hacking exercises.</p>
       </div>
 </div>
+
+<!-- Project prnt-fetcher -->
+<div class="expandable-card project-card">
+  <h3>prnt-fetcher - screenshot enumeration</h3>
+  <img src="/images/lightshot.png" alt="Lightshot logo">
+  <p class="card-short-desc">A Node.js app that shows how guessable 6-character IDs make "unlisted" Lightshot screenshots public, with a rate-limited downloader and a browser viewer.</p>
+
+  <div class="project-actions">
+    <a href="https://github.com/ThrillMan/prnt-fetcher" target="_blank" class="github-btn">View on GitHub</a>
+    <button class="show-more-btn" aria-expanded="false">
+      Show More Info <span class="icon">↓</span>
+    </button>
+  </div>
+
+  <div class="card-more-info">
+    <p>prnt.sc links use short 6-character IDs and no access control, so anyone can guess a valid link and open someone else's screenshot. That's a textbook insecure direct object reference (IDOR). prnt-fetcher shows the problem in practice. It picks random IDs, filters out removed and placeholder images, saves real screenshots to /tmp, and serves them through a local web viewer.
+       </p>
+  </div>
+</div>
+
+
     <!-- Project Virtual Alcohol Gallery -->
     <div class="expandable-card project-card">
       <h3>Virtual Alcohol Gallery</h3>
@@ -203,6 +224,7 @@
         <p>Built for a Computer Graphics and Visualization course using C++ and OpenGL. It utilizes GLFW, GLEW, and custom GLSL shaders to simulate intoxication through screen distortions and impaired controls when the player drinks, alongside a smoking mechanic.</p>
       </div>
     </div>
+    
 <!-- Project Falling Sand -->
     <div class="expandable-card project-card">
       <h3>Falling Sand Simulation</h3>
@@ -290,7 +312,7 @@
 
       
   </div>
-  <hr style="width:90%;border-width: 2px;background-color: white;color:white;border-radius: 30px;padding-bottom: 4px;">
+  <hr>
   <div class="show-more-projects-container">
     
     <button id="show-more-projects-btn" class="show-more-btn">Show More Projects</button>
@@ -314,7 +336,7 @@
     As a Power BI Analyst, I transform complex data from the Business Central ERP into actionable business insights. Using DAX, Power Query and Power BI interface, I build interactive dashboards and automate reporting workflows to drive informed decision-making.
 </p>
 <h3>Fun stuff</h3>
-<p class="card-short-desc" style="margin-bottom: 0;">Besides tech, I love mountains! In the photo, behind me, you can see the city of Bilbao as well as Mount Pagasarri, which I had the pleasure of hiking. :)
+<p class="card-short-desc" style="margin-bottom: 0;">Besides tech, I love mountains! In the photo, behind me, you can see Fuji Mountain!
             </p>
         </div>
     </section>
